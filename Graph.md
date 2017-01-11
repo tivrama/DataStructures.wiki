@@ -3,7 +3,7 @@ Graph class creates a new instance of a graph.  Other graphs can be passed into 
 
 ### Graph Methods
 #### Create
-- (the only creation is by creating a new instance of the class: ```let myGraph = new Graph({"hello": "world"}, [yourGraph, theirGraph])```)
+- (the only creation is by sntanciating a new instance of the class: ```let myGraph = new Graph('{hello: 'world'}, [yourGraph, theirGraph])```)
 
 #### Lookup
 - connectedTo(node)
@@ -23,7 +23,7 @@ Graph class creates a new instance of a graph.  Other graphs can be passed into 
 - removeTwoWayEdges(toNode)
 
 #### Helper Methods
-- mapToArray(cb)
+- mapToArray(callback)
 - mapIdToArray()
-- filterToArray(cb)
+- filterToArray(callback)
 - countNodes()
