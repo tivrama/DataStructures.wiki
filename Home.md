@@ -13,6 +13,3 @@ Writen in ES6.  Create instances of each data structure by importing only the cl
 - Graph
 - Stack
 - Queue
-
-(coming soon)
-- Set
