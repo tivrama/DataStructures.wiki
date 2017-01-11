@@ -3,7 +3,7 @@ Graph class creates a new instance of a graph.  Other graphs can be passed into 
 
 ### Graph Methods
 #### Create
-- (the only creation is by sntanciating a new instance of the class: ```let myGraph = new Graph('{hello: 'world'}, [yourGraph, theirGraph])```)
+- (the only creation is by instantiating a new instance of the class: ```let myGraph = new Graph('{hello: 'world'}, [yourGraph, theirGraph])```)
 
 #### Lookup
 - connectedTo(node)
