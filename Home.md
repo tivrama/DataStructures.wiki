@@ -1,6 +1,5 @@
 # DataStructures
 ##[To The Wiki](https://github.com/tivrama/DataStructures/wiki)
-License (MIT)
 
 ## Usage
 The spirit behind this project is to allow the use of classic data structures within Javascript applications, and to allow the storage of data types such as objects, functions, arrays, and even other instances of any kind of data structures (like a Linked List within a Graph).  To accomplish this, most of the data structures here use an __id in place of the value for reference.  
