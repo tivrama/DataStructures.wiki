@@ -1,6 +1,9 @@
 ## Tree
 Tree begins with a root node.  Branches and leaves are added with the addChild method.  All methods can be invoked on the root or on any other node.  
- 
+
+#### Instantiate
+```let myTree = new Tree(value)```
+
 ### Tree Methods
 #### Create
 - addChild(value)
