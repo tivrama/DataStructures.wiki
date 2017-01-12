@@ -4,12 +4,12 @@
 Writen in ES6.  Create instances of each data structure by importing only the class you want.  For example:
 ```import { LinkedList } from 'data-structures';```
 
-### test: run mocha
-This is an [example link](https://github.com/tivrama/DataStructures/wiki/Binary-Tree-(Random)).
 ## Classes
-- LinkedList
-- Tree
 - [BinaryTree](https://github.com/tivrama/DataStructures/wiki/Binary-Tree-(Random))
-- Graph
-- Stack
-- Queue
+- [Graph](https://github.com/tivrama/DataStructures/wiki/Graph)
+- [LinkedList](https://github.com/tivrama/DataStructures/wiki/Linked-List-(Single))
+- [Queue](https://github.com/tivrama/DataStructures/wiki/Queue)
+- [Stack](https://github.com/tivrama/DataStructures/wiki/Stack)
+- [Tree](https://github.com/tivrama/DataStructures/wiki/Tree)
+
+### test: run mocha
