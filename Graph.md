@@ -1,10 +1,10 @@
 ## Graph (Directed)
 Graph class creates a new instance of a graph.  Other graphs can be passed into the second parameter (which is an array) as edges. Each graph has a unique ID.  
 
-### Graph Methods
-#### Create
-The only creation is by instantiating a new instance of the class: ```let myGraph = new Graph({hello: 'world'}, [yourGraph, theirGraph])```
+#### Create / Instantiate
+- The only creation is by instantiating a new instance of the class: ```let myGraph = new Graph({hello: 'world'}, [yourGraph, theirGraph])```
 
+### Graph Methods
 #### Lookup
 - connectedTo(node)
 - connectedToVal(Val)
@@ -18,12 +18,11 @@ The only creation is by instantiating a new instance of the class: ```let myGrap
 - addEdge(toNode)
 - addTwoWayEdges(toNode)
 - removeEdge(fromNode, toNode)
-
-#### Delete
 - removeTwoWayEdges(toNode)
 
 #### Helper Methods
-- mapToArray(callback)
+- mapValToArray(optionalCallback)
 - mapIdToArray()
-- filterToArray(callback)
+- filterToArray(callbackPredicate)
 - countNodes()
+- degreesOfSeperation(toNode)
