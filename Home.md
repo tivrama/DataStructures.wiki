@@ -1,6 +1,6 @@
 # DataStructures
 
-## Usage (still under construction)
+## Usage
 Writen in ES6.  Create instances of each data structure by importing only the class you want.  For example:
 ```import { LinkedList } from 'data-structures';```
 
