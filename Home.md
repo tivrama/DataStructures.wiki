@@ -13,3 +13,5 @@ Writen in ES6.  Create instances of each data structure by importing only the cl
 - [Tree](https://github.com/tivrama/DataStructures/wiki/Tree)
 
 ### test: run mocha
+
+License (MIT)
