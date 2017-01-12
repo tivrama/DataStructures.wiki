@@ -1,3 +1,5 @@
+[Comment1]comment11
+[//Comment2]comment22
 ## Linked List (Single)
 Linked List creates nodes that that are linked via a next property on each node.  When creating an instance of LinkedList, the instance will keep track of the head, tail and length.  It will also create a unique ID for each node with methods that can CRUD by value or ID.  
 ### Linked List Methods
