@@ -5,11 +5,11 @@ Writen in ES6.  Create instances of each data structure by importing only the cl
 ```import { LinkedList } from 'data-structures';```
 
 ### test: run mocha
-
+This is an [example link](https://github.com/tivrama/DataStructures/wiki/Binary-Tree-(Random)).
 ## Classes
 - LinkedList
 - Tree
-- BinaryTree
+- [BinaryTree](https://github.com/tivrama/DataStructures/wiki/Binary-Tree-(Random))
 - Graph
 - Stack
 - Queue
