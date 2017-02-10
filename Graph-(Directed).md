@@ -2,7 +2,8 @@
 Graph class creates a new instance of a graph.  Other graphs can be passed into the second parameter (which is an array) as edges. Each graph has a unique ID.  
 
 #### Create / Instantiate
-- The only creation is by instantiating a new instance of the class: ```let myGraph = new Graph({hello: 'world'}, [yourGraph, theirGraph])```
+- The only creation is by instantiating a new instance of the class:  
+```let myGraph = new Graph({hello: 'world'}, [yourGraph, theirGraph])```
 
 ### Graph Methods
 #### Lookup
