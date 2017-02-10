@@ -21,8 +21,8 @@ Graph class creates a new instance of a graph.  Other graphs can be passed into 
 - removeTwoWayEdges(toNode)
 
 #### Helper Methods
-- mapValToArray(optionalCallback)
-- mapIdToArray()
-- filterToArray(callbackPredicate)
-- countNodes()
-- degreesOfSeperation(toNode)
+- mapValToArray(optionalCallback, distance)
+- mapIdToArray(distance)
+- filterToArray(callbackPredicate, distance)
+- countNodes(distance)
+- closestDegreeOfSeperation(toNode, distance)
